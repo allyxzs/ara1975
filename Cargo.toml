@@ -1,0 +1,18 @@
+[package]
+name = "ara1975"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 1975 Mushroom Foraging Safety Notebook - mushroom identification safety notebook, never eat wild finds on app advice, no external crates"
+license = "MIT"
+
+[lib]
+name = "ara1975"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara1975"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
